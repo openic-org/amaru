@@ -1,4 +1,4 @@
-* Extracted by KLayout with SG13G2 LVS runset on : 23/08/2025 11:42
+* Extracted by KLayout with SG13G2 LVS runset on : 14/01/2026 13:09
 
 .SUBCKT inv_1x VSS Z A VDD
 M$1 VSS A Z VSS sg13_lv_nmos L=0.13u W=1u AS=0.34p AD=0.34p PS=2.68u PD=2.68u

@@ -1,0 +1,1253 @@
+* Extracted by KLayout with SG13G2 LVS runset on : 20/01/2026 16:31
+
+.SUBCKT sg12g2_Gallery
+X$1 \$1 \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96
++ \$I96 \$I228 \$I228 \$I228 \$I228 \$I228 \$I96 \$I228 \$I228 \$I228 \$I228
++ \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I228 \$I16 \$I478 \$I16 \$I16
++ \$I478 \$I16 \$I16 \$I478 \$I478 \$I478 sg13g2_Filler4000
+X$2 \$1 \$I228 \$I96 \$I96 \$I228 \$I228 \$I16 \$I478 sg13g2_IOPadTriOut16mA
+X$3 \$1 \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96
++ \$I96 \$I228 \$I228 \$I228 \$I228 \$I228 \$I96 \$I228 \$I228 \$I228 \$I228
++ \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I228 \$I16 \$I478 \$I16 \$I16
++ \$I478 \$I16 \$I16 \$I478 \$I478 \$I478 sg13g2_Filler4000
+X$4 \$1 \$I228 \$I96 \$I96 \$I228 \$I228 \$I16 \$I478 sg13g2_IOPadTriOut30mA
+X$5 \$1 \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96
++ \$I96 \$I228 \$I228 \$I228 \$I228 \$I228 \$I96 \$I228 \$I228 \$I228 \$I228
++ \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I228 \$I16 \$I478 \$I16 \$I16
++ \$I478 \$I16 \$I16 \$I478 \$I478 \$I478 sg13g2_Filler4000
+X$6 \$1 \$I228 \$I96 \$I96 \$I228 \$I228 \$I16 \$I478 sg13g2_IOPadTriOut4mA
+X$7 \$1 \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96
++ \$I96 \$I228 \$I228 \$I228 \$I228 \$I228 \$I96 \$I228 \$I228 \$I228 \$I228
++ \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I228 \$I16 \$I478 \$I16 \$I16
++ \$I478 \$I16 \$I16 \$I478 \$I478 \$I478 sg13g2_Filler4000
+X$8 \$1 \$I228 \$I96 \$I96 \$I228 \$I228 \$I16 \$I478 sg13g2_IOPadOut16mA
+X$9 \$1 \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96
++ \$I96 \$I228 \$I228 \$I228 \$I228 \$I228 \$I96 \$I228 \$I228 \$I228 \$I228
++ \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I228 \$I16 \$I478 \$I16 \$I16
++ \$I478 \$I16 \$I16 \$I478 \$I478 \$I478 sg13g2_Filler4000
+X$10 \$1 \$I228 \$I96 \$I96 \$I228 \$I228 \$I16 \$I478 sg13g2_IOPadInOut16mA
+X$11 \$1 \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96
++ \$I96 \$I228 \$I228 \$I228 \$I228 \$I228 \$I96 \$I228 \$I228 \$I228 \$I228
++ \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I228 \$I16 \$I478 \$I16 \$I16
++ \$I478 \$I16 \$I16 \$I478 \$I478 \$I478 sg13g2_Filler4000
+X$12 \$1 \$I228 \$I96 \$I96 \$I228 \$I228 \$I16 \$I478 sg13g2_IOPadOut30mA
+X$13 \$1 \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96
++ \$I96 \$I228 \$I228 \$I228 \$I228 \$I228 \$I96 \$I228 \$I228 \$I228 \$I228
++ \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I228 \$I16 \$I478 \$I16 \$I16
++ \$I478 \$I16 \$I16 \$I478 \$I478 \$I478 sg13g2_Filler4000
+X$14 \$1 \$I228 \$I96 \$I96 \$I228 \$I228 \$I16 \$I478 sg13g2_IOPadOut4mA
+X$15 \$1 \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96
++ \$I96 \$I228 \$I228 \$I228 \$I228 \$I228 \$I96 \$I228 \$I228 \$I228 \$I228
++ \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I228 \$I16 \$I478 \$I16 \$I16
++ \$I478 \$I16 \$I16 \$I478 \$I478 \$I478 sg13g2_Filler4000
+X$16 \$1 \$I228 \$I96 \$I96 \$I228 \$I228 \$I16 \$I478 sg13g2_IOPadInOut30mA
+X$17 \$1 \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96
++ \$I96 \$I228 \$I228 \$I228 \$I228 \$I228 \$I96 \$I228 \$I228 \$I228 \$I228
++ \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I228 \$I16 \$I478 \$I16 \$I16
++ \$I478 \$I16 \$I16 \$I478 \$I478 \$I478 sg13g2_Filler4000
+X$18 \$1 \$I228 \$I96 \$I96 \$I228 \$I228 \$I16 \$I478 sg13g2_IOPadInOut4mA
+X$19 \$1 \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96
++ \$I96 \$I228 \$I228 \$I228 \$I228 \$I228 \$I96 \$I228 \$I228 \$I228 \$I228
++ \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I228 \$I16 \$I478 \$I16 \$I16
++ \$I478 \$I16 \$I16 \$I478 \$I478 \$I478 sg13g2_Filler4000
+X$20 \$1 \$I228 \$I96 \$I96 \$I228 \$I16 \$I478 sg13g2_IOPadIn
+X$21 \$1 \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96
++ \$I96 \$I228 \$I228 \$I228 \$I228 \$I228 \$I96 \$I228 \$I228 \$I228 \$I228
++ \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I228 \$I16 \$I478 \$I16 \$I16
++ \$I478 \$I16 \$I16 \$I478 \$I478 \$I478 sg13g2_Filler4000
+X$22 \$1 \$I478 \$I228 \$I96 \$I96 \$I228 \$I16 sg13g2_IOPadVss
+X$23 \$1 \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96
++ \$I96 \$I228 \$I228 \$I228 \$I228 \$I228 \$I96 \$I228 \$I228 \$I228 \$I228
++ \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I228 \$I16 \$I478 \$I16 \$I16
++ \$I478 \$I16 \$I16 \$I478 \$I478 \$I478 sg13g2_Filler4000
+X$24 \$1 \$I228 \$I96 \$I228 \$I16 \$I478 sg13g2_IOPadIOVss
+X$25 \$1 \$I16 \$I228 \$I96 \$I96 \$I228 \$I96 \$I228 \$I478 sg13g2_IOPadVdd
+X$26 \$1 \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96
++ \$I96 \$I228 \$I228 \$I228 \$I228 \$I228 \$I96 \$I228 \$I228 \$I228 \$I228
++ \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I228 \$I16 \$I478 \$I16 \$I16
++ \$I478 \$I16 \$I16 \$I478 \$I478 \$I478 sg13g2_Filler4000
+X$27 \$1 \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96
++ \$I96 \$I228 \$I228 \$I228 \$I228 \$I228 \$I96 \$I228 \$I228 \$I228 \$I228
++ \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I228 \$I16 \$I478 \$I16 \$I16
++ \$I478 \$I16 \$I16 \$I478 \$I478 \$I478 sg13g2_Filler4000
+X$28 \$1 \$I228 \$I96 \$I96 \$I96 \$I16 \$I478 sg13g2_IOPadIOVdd
+X$29 \$1 \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I228 \$I96 \$I96 \$I96 \$I96
++ \$I96 \$I228 \$I96 \$I228 \$I228 \$I228 \$I228 \$I228 \$I96 \$I228 \$I228
++ \$I228 \$I228 \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I228 \$I16 \$I16
++ \$I16 \$I478 \$I478 \$I16 \$I16 \$I478 \$I478 \$I478 sg13g2_Filler200
+X$30 \$1 \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96
++ \$I96 \$I228 \$I228 \$I228 \$I228 \$I228 \$I96 \$I228 \$I228 \$I228 \$I228
++ \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I228 \$I16 \$I16 \$I478 \$I16
++ \$I478 \$I16 \$I478 \$I478 \$I16 \$I478 sg13g2_Filler400
+X$31 \$1 \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96
++ \$I96 \$I228 \$I228 \$I228 \$I228 \$I228 \$I96 \$I228 \$I228 \$I228 \$I228
++ \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I228 \$I16 \$I478 \$I16 \$I16
++ \$I478 \$I16 \$I478 \$I478 \$I16 \$I478 sg13g2_Filler1000
+X$32 \$1 \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96
++ \$I96 \$I228 \$I228 \$I228 \$I228 \$I228 \$I96 \$I228 \$I228 \$I228 \$I228
++ \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I228 \$I16 \$I16 \$I478 \$I478
++ \$I16 \$I16 \$I478 \$I478 \$I478 \$I16 sg13g2_Filler2000
+X$33 \$1 \$I228 \$I96 \$I96 \$I228 \$I228 \$I16 \$I478 sg13g2_IOPadAnalog
+X$34 \$1 \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96
++ \$I96 \$I228 \$I228 \$I228 \$I228 \$I228 \$I96 \$I228 \$I228 \$I228 \$I228
++ \$I228 \$I96 \$I96 \$I96 \$I96 \$I96 \$I96 \$I16 \$I228 \$I16 \$I16 \$I478
++ \$I478 \$I16 \$I16 \$I478 \$I478 \$I478 sg13g2_Corner
+X$35 \$1 \$I228 \$I96 \$I96 \$I96 \$I228 \$I96 \$I228 \$I96 \$I96 \$I16 \$I228
++ \$I478 \$I478 \$I16 sg13g2_Filler10000
+.ENDS sg12g2_Gallery
+
+.SUBCKT sg13g2_IOPadAnalog \$1 \$3 iovss iovss$1 iovdd iovdd$1 vdd vss
+X$1 \$1 iovss iovdd pad|padres pad|padres pad|padres pad|padres pad|padres
++ pad|padres pad|padres pad|padres pad|padres pad|padres sg13g2_Clamp_P20N0D
+X$2 \$1 iovss iovdd pad|padres pad|padres sg13g2_DCPDiode
+X$3 \$3 \$1 iovss pad|padres pad|padres pad|padres pad|padres pad|padres
++ pad|padres pad|padres pad|padres pad|padres pad|padres sg13g2_Clamp_N20N0D
+X$4 \$3 \$1 iovss pad|padres pad|padres sg13g2_DCNDiode
+X$5 \$1 iovss pad|padres iovdd$1 sg13g2_SecondaryProtection
+R$1 \$1 iovss ptap1 A=4273.4p P=593.62u
+R$2 \$1 vss ptap1 A=23.85p P=159.6u
+R$3 \$1 iovss ptap1 A=100.5448p P=518.68u
+R$4 \$1 iovss ptap1 A=4.3112p P=25.36u
+R$5 \$1 iovss ptap1 A=4.7192p P=27.76u
+.ENDS sg13g2_IOPadAnalog
+
+.SUBCKT sg13g2_Filler10000 \$1 iovdd iovss iovss$1 iovss$2 iovdd$1 iovss$3
++ iovdd$2 iovss$4 iovss$5 vdd \$15 vss vss$1 \$19
+R$1 \$1 iovss$2 ptap1 A=1215.72p P=148.12u
+R$2 \$1 iovss$3 ptap1 A=1190.97p P=147.12u
+R$3 \$1 iovss$4 ptap1 A=1215.225p P=148.1u
+R$4 \$1 vss$1 ptap1 A=14.85p P=99.6u
+.ENDS sg13g2_Filler10000
+
+.SUBCKT sg13g2_Filler2000 \$1 iovdd iovss iovss$1 iovss$2 iovss$3 iovss$4
++ iovss$5 iovss$6 iovss$7 iovss$8 iovss$9 iovss$10 iovdd$1 iovdd$2 iovdd$3
++ iovdd$4 iovdd$5 iovss$11 iovdd$6 iovdd$7 iovdd$8 iovdd$9 iovdd$10 iovss$12
++ iovss$13 iovss$14 iovss$15 iovss$16 iovss$17 \$34 vdd \$36 vss vss$1 vdd$1
++ vdd$2 vss$2 vss$3 vss$4 vdd$3
+R$1 \$1 iovss$10 ptap1 A=233.32p P=68.12u
+R$2 \$1 iovss$11 ptap1 A=228.57p P=67.12u
+R$3 \$1 iovss$12 ptap1 A=233.225p P=68.1u
+R$4 \$1 vss ptap1 A=2.85p P=19.6u
+.ENDS sg13g2_Filler2000
+
+.SUBCKT sg13g2_Filler1000 \$1 iovdd iovss iovss$1 iovss$2 iovss$3 iovss$4
++ iovss$5 iovss$6 iovss$7 iovss$8 iovss$9 iovss$10 iovdd$1 iovdd$2 iovdd$3
++ iovdd$4 iovdd$5 iovss$11 iovdd$6 iovdd$7 iovdd$8 iovdd$9 iovdd$10 iovss$12
++ iovss$13 iovss$14 iovss$15 iovss$16 iovss$17 \$34 vdd vss vdd$1 vdd$2 vss$1
++ \$41 vss$2 vss$3 vdd$3 vss$4
+R$1 \$1 iovss$10 ptap1 A=110.52p P=58.12u
+R$2 \$1 iovss$11 ptap1 A=108.27p P=57.12u
+R$3 \$1 iovss$12 ptap1 A=110.475p P=58.1u
+R$4 \$1 vss ptap1 A=1.368p P=9.72u
+.ENDS sg13g2_Filler1000
+
+.SUBCKT sg13g2_Filler400 \$1 iovdd iovss iovss$1 iovss$2 iovss$3 iovss$4
++ iovss$5 iovss$6 iovss$7 iovss$8 iovss$9 iovss$10 iovdd$1 iovdd$2 iovdd$3
++ iovdd$4 iovdd$5 iovss$11 iovdd$6 iovdd$7 iovdd$8 iovdd$9 iovdd$10 iovss$12
++ iovss$13 iovss$14 iovss$15 iovss$16 iovss$17 \$34 vdd vdd$1 vss vdd$2 vss$1
++ \$40 vss$2 vss$3 vdd$3 vss$4
+R$1 \$1 iovss$10 ptap1 A=38.3136p P=52.24u
+R$2 \$1 iovss$11 ptap1 A=37.5336p P=51.24u
+R$3 \$1 iovss$12 ptap1 A=38.298p P=52.22u
+R$4 \$1 vss$1 ptap1 A=0.672p P=5.08u
+.ENDS sg13g2_Filler400
+
+.SUBCKT sg13g2_Filler200 \$1 \$2 iovss iovss$1 iovss$2 iovss$3 iovss$4 \$8
++ iovss$5 iovss$6 iovss$7 iovss$8 iovss$9 \$14 iovss$10 iovdd iovdd$1 iovdd$2
++ iovdd$3 iovdd$4 iovss$11 iovdd$5 iovdd$6 iovdd$7 iovdd$8 iovdd$9 iovss$12
++ iovss$13 iovss$14 iovss$15 iovss$16 iovss$17 \$36 vdd vdd$1 vdd$2 vss vss$1
++ \$42 vdd$3 vss$2 vss$3 vss$4
+R$1 \$1 iovss$10 ptap1 A=13.7536p P=50.24u
+R$2 \$1 iovss$11 ptap1 A=13.4736p P=49.24u
+R$3 \$1 iovss$12 ptap1 A=13.748p P=50.22u
+R$4 \$1 vss$1 ptap1 A=0.678p P=5.12u
+.ENDS sg13g2_Filler200
+
+.SUBCKT sg13g2_Corner \$1 \$2 iovss iovss$1 iovss$2 iovss$3 iovss$4 iovss$5
++ iovss$6 iovss$7 iovss$8 iovss$9 iovss$10 iovdd iovdd$1 iovdd$2 iovdd$3
++ iovdd$4 iovss$11 iovdd$5 iovdd$6 iovdd$7 iovdd$8 iovdd$9 iovss$12 iovss$13
++ iovss$14 iovss$15 iovss$16 iovss$17 vdd \$32 vdd$1 vdd$2 vss vss$1 \$37 vdd$3
++ vss$2 vss$3 vss$4
+R$1 \$1 iovss$10 ptap1 A=4546.51p P=420.331u
+R$2 \$1 iovss$11 ptap1 A=3344.1864p P=326.866u
+R$3 \$1 iovss$12 ptap1 A=2278.0436p P=235.225u
+R$4 \$1 vss$1 ptap1 A=13.1934p P=84.704u
+.ENDS sg13g2_Corner
+
+.SUBCKT sg13g2_IOPadTriOut30mA \$1 \$3 iovss iovss$1 iovdd iovdd$1 vdd vss
+X$1 iovdd$1 vdd vss \$5 \$25 c2p c2p_en \$1 sg13g2_GateDecode
+X$2 \$1 iovss iovdd pad pad sg13g2_DCPDiode
+X$3 \$1 iovss iovdd pad pad pad pad pad pad pad pad \$25 sg13g2_Clamp_P15N15D
+X$4 \$3 \$1 iovss pad pad sg13g2_DCNDiode
+X$5 \$3 \$1 iovss pad pad pad pad pad pad pad pad \$5 sg13g2_Clamp_N15N15D
+R$1 \$1 vss ptap1 A=24p P=160.6u
+R$2 \$1 iovss ptap1 A=4413.9448p P=953.3u
+.ENDS sg13g2_IOPadTriOut30mA
+
+.SUBCKT sg13g2_IOPadTriOut16mA \$1 \$3 iovss iovss$1 iovdd iovdd$1 vdd vss
+X$1 iovdd$1 vdd vss \$5 \$19 c2p c2p_en \$1 sg13g2_GateDecode
+X$2 \$1 iovss iovdd pad pad sg13g2_DCPDiode
+X$3 \$1 iovss iovdd pad pad pad pad \$19 sg13g2_Clamp_P8N8D
+X$4 \$3 \$1 iovss pad pad sg13g2_DCNDiode
+X$5 \$3 \$1 iovss pad pad pad pad \$5 sg13g2_Clamp_N8N8D
+R$1 \$1 vss ptap1 A=24p P=160.6u
+R$2 \$1 iovss ptap1 A=4413.9448p P=953.3u
+.ENDS sg13g2_IOPadTriOut16mA
+
+.SUBCKT sg13g2_IOPadTriOut4mA \$1 \$3 iovss iovss$1 iovdd iovdd$1 vdd vss
+X$1 iovdd$1 vdd vss \$5 \$13 c2p c2p_en \$1 sg13g2_GateDecode
+X$2 \$1 iovss iovdd pad pad sg13g2_DCPDiode
+X$3 \$1 iovss iovdd pad \$13 sg13g2_Clamp_P2N2D
+X$4 \$3 \$1 iovss pad pad sg13g2_DCNDiode
+X$5 \$3 \$1 iovss \$5 pad sg13g2_Clamp_N2N2D
+R$1 \$1 vss ptap1 A=24p P=160.6u
+R$2 \$1 iovss ptap1 A=4413.9448p P=953.3u
+.ENDS sg13g2_IOPadTriOut4mA
+
+.SUBCKT sg13g2_IOPadOut16mA \$1 \$3 iovss iovss$1 iovdd iovdd$1 vdd vss
+X$1 \$1 iovss iovdd pad pad pad pad \$19 sg13g2_Clamp_P8N8D
+X$2 \$1 iovss iovdd pad pad sg13g2_DCPDiode
+X$3 iovdd$1 vdd vss \$19 \$5 c2p \$1 sg13g2_GateLevelUpInv
+X$4 \$3 \$1 iovss pad pad sg13g2_DCNDiode
+X$5 \$3 \$1 iovss pad pad pad pad \$5 sg13g2_Clamp_N8N8D
+R$1 \$1 vss ptap1 A=24p P=160.6u
+R$2 \$1 iovss ptap1 A=4413.9448p P=953.3u
+.ENDS sg13g2_IOPadOut16mA
+
+.SUBCKT sg13g2_IOPadInOut16mA \$1 \$3 iovss iovss$1 iovdd iovdd$1 vdd vss
+X$1 \$1 pad iovdd$1 iovss vss p2c vdd sg13g2_LevelDown
+X$2 iovdd$1 vdd vss \$5 \$19 c2p c2p_en \$1 sg13g2_GateDecode
+X$3 \$1 iovss iovdd pad pad pad pad \$19 sg13g2_Clamp_P8N8D
+X$4 \$1 iovss iovdd pad pad sg13g2_DCPDiode
+X$5 \$3 \$1 iovss pad pad pad pad \$5 sg13g2_Clamp_N8N8D
+X$6 \$3 \$1 iovss pad pad sg13g2_DCNDiode
+R$1 \$1 iovss ptap1 A=4422.9752p P=996.1u
+R$2 \$1 vss ptap1 A=24p P=160.6u
+.ENDS sg13g2_IOPadInOut16mA
+
+.SUBCKT sg13g2_IOPadOut30mA \$1 \$3 iovss iovss$1 iovdd iovdd$1 vdd vss
+X$1 iovdd$1 vdd vss \$27 \$5 c2p \$1 sg13g2_GateLevelUpInv
+X$2 \$1 iovss iovdd pad pad sg13g2_DCPDiode
+X$3 \$1 iovss iovdd pad pad pad pad pad pad pad pad \$27 sg13g2_Clamp_P15N15D
+X$4 \$3 \$1 iovss pad pad sg13g2_DCNDiode
+X$5 \$3 \$1 iovss pad pad pad pad pad pad pad pad \$5 sg13g2_Clamp_N15N15D
+R$1 \$1 vss ptap1 A=24p P=160.6u
+R$2 \$1 iovss ptap1 A=4413.9448p P=953.3u
+.ENDS sg13g2_IOPadOut30mA
+
+.SUBCKT sg13g2_IOPadOut4mA \$1 \$3 iovss iovss$1 iovdd iovdd$1 vdd vss
+X$1 iovdd$1 vdd vss \$15 \$5 c2p \$1 sg13g2_GateLevelUpInv
+X$2 \$1 iovss iovdd pad pad sg13g2_DCPDiode
+X$3 \$1 iovss iovdd pad \$15 sg13g2_Clamp_P2N2D
+X$4 \$3 \$1 iovss pad pad sg13g2_DCNDiode
+X$5 \$3 \$1 iovss \$5 pad sg13g2_Clamp_N2N2D
+R$1 \$1 iovss ptap1 A=4413.9448p P=953.3u
+R$2 \$1 vss ptap1 A=24p P=160.6u
+.ENDS sg13g2_IOPadOut4mA
+
+.SUBCKT sg13g2_IOPadInOut30mA \$1 \$3 iovss iovss$1 iovdd iovdd$1 vdd vss
+X$1 iovdd$1 vdd vss \$5 \$27 c2p c2p_en \$1 sg13g2_GateDecode
+X$2 \$1 pad iovdd$1 iovss vss p2c vdd sg13g2_LevelDown
+X$3 \$1 iovss iovdd pad pad pad pad pad pad pad pad \$27 sg13g2_Clamp_P15N15D
+X$4 \$1 iovss iovdd pad pad sg13g2_DCPDiode
+X$5 \$3 \$1 iovss pad pad sg13g2_DCNDiode
+X$6 \$3 \$1 iovss pad pad pad pad pad pad pad pad \$5 sg13g2_Clamp_N15N15D
+R$1 \$1 vss ptap1 A=24p P=160.6u
+R$2 \$1 iovss ptap1 A=4422.9752p P=996.1u
+.ENDS sg13g2_IOPadInOut30mA
+
+.SUBCKT sg13g2_IOPadInOut4mA \$1 \$3 iovss iovss$1 iovdd iovdd$1 vdd vss
+X$1 \$3 \$1 iovss \$5 pad sg13g2_Clamp_N2N2D
+X$2 \$3 \$1 iovss pad pad sg13g2_DCNDiode
+X$3 \$1 iovss iovdd pad pad sg13g2_DCPDiode
+X$4 \$1 iovss iovdd pad \$15 sg13g2_Clamp_P2N2D
+X$5 \$1 pad iovdd$1 iovss vss p2c vdd sg13g2_LevelDown
+X$6 iovdd$1 vdd vss \$5 \$15 c2p c2p_en \$1 sg13g2_GateDecode
+R$1 \$1 iovss ptap1 A=4422.9752p P=996.1u
+R$2 \$1 vss ptap1 A=24p P=160.6u
+.ENDS sg13g2_IOPadInOut4mA
+
+.SUBCKT sg13g2_IOPadIn \$1 \$3 iovss iovss$1 iovdd vdd vss
+X$1 \$1 pad iovdd iovss$1 vss p2c vdd sg13g2_LevelDown
+X$2 \$1 iovss$1 iovdd pad pad sg13g2_DCPDiode
+X$3 \$3 \$1 iovss pad pad sg13g2_DCNDiode
+R$1 \$1 vss ptap1 A=24p P=160.6u
+R$2 \$1 iovss$1 ptap1 A=5416.1304p P=746.28u
+.ENDS sg13g2_IOPadIn
+
+.SUBCKT sg13g2_IOPadVss \$1 vss \$3 iovss iovss$1 iovdd vdd
+X$1 \$1 iovss$1 iovdd vss vss sg13g2_DCPDiode
+X$2 \$3 \$1 iovss vss vss sg13g2_DCNDiode
+R$1 \$1 iovss$1 ptap1 A=5407.1p P=703.48u
+R$2 \$1 vss ptap1 A=24p P=160.6u
+.ENDS sg13g2_IOPadVss
+
+.SUBCKT sg13g2_IOPadIOVss \$1 \$2 iovss iovdd vdd vss
+X$1 \$1 iovss iovdd iovss iovss sg13g2_DCPDiode
+X$2 \$2 \$1 iovss iovss iovss sg13g2_DCNDiode
+R$1 \$1 iovss ptap1 A=5407.1p P=703.48u
+R$2 \$1 vss ptap1 A=24p P=160.6u
+.ENDS sg13g2_IOPadIOVss
+
+.SUBCKT sg13g2_Filler4000 \$1 iovdd iovss iovss$1 iovss$2 iovss$3 iovss$4
++ iovss$5 iovss$6 iovss$7 iovss$8 iovss$9 iovss$10 iovdd$1 iovdd$2 iovdd$3
++ iovdd$4 iovdd$5 iovss$11 iovdd$6 iovdd$7 iovdd$8 iovdd$9 iovdd$10 iovss$12
++ iovss$13 iovss$14 iovss$15 iovss$16 iovss$17 \$34 vdd vss vdd$1 vdd$2 vss$1
++ \$40 vdd$3 vss$2 vss$3 vss$4
+R$1 \$1 iovss$10 ptap1 A=478.92p P=88.12u
+R$2 \$1 iovss$11 ptap1 A=469.17p P=87.12u
+R$3 \$1 iovss$12 ptap1 A=478.725p P=88.1u
+R$4 \$1 vss ptap1 A=5.85p P=39.6u
+.ENDS sg13g2_Filler4000
+
+.SUBCKT sg13g2_IOPadIOVdd \$1 iovdd iovss iovss$1 iovss$2 vdd vss
+X$1 iovdd \$1 iovss iovdd iovdd iovdd iovdd iovdd iovdd iovdd iovdd iovdd iovdd
++ iovdd iovdd iovdd iovdd iovdd iovdd iovdd iovdd iovdd iovdd iovdd iovdd \$7
++ sg13g2_Clamp_N43N43D4R
+X$2 \$1 iovdd sg13g2_RCClampResistor
+X$3 \$1 iovss$2 iovdd \$7 iovdd sg13g2_RCClampInverter
+R$1 \$1 iovss$2 ptap1 A=2052.0763p P=727.52u
+R$2 \$1 vss ptap1 A=24p P=160.6u
+.ENDS sg13g2_IOPadIOVdd
+
+.SUBCKT sg13g2_IOPadVdd \$1 vdd \$3 iovss iovss$1 iovdd iovss$2 iovdd$1 vss
+X$1 \$1 vdd sg13g2_RCClampResistor
+X$2 \$3 \$1 iovss vdd vdd vdd vdd vdd vdd vdd vdd vdd vdd vdd vdd vdd vdd vdd
++ vdd vdd vdd vdd vdd vdd vdd \$10 sg13g2_Clamp_N43N43D4R
+X$3 \$1 iovss$2 vdd \$10 vdd sg13g2_RCClampInverter
+R$1 \$1 iovss$2 ptap1 A=2051.93485p P=727.53u
+R$2 \$1 vss ptap1 A=24p P=160.6u
+.ENDS sg13g2_IOPadVdd
+
+.SUBCKT sg13g2_Clamp_P20N0D \$1 iovss iovdd pad pad$1 pad$2 pad$3 pad$4 pad$5
++ pad$6 pad$7 pad$8 pad$9
+M$1 iovdd \$5 pad iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.1302p AD=3.9294p
++ PS=14.26u PD=7.84u
+M$2 pad \$5 iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$3 iovdd \$5 pad$1 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$4 pad$1 \$5 iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$5 iovdd \$5 pad$2 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$6 pad$2 \$5 iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$7 iovdd \$5 pad$3 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$8 pad$3 \$5 iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$9 iovdd \$5 pad$4 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$10 pad$4 \$5 iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$11 iovdd \$5 pad$5 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$12 pad$5 \$5 iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$13 iovdd \$5 pad$6 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$14 pad$6 \$5 iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$15 iovdd \$5 pad$7 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$16 pad$7 \$5 iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$17 iovdd \$5 pad$8 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$18 pad$8 \$5 iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$19 iovdd \$5 pad$9 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$20 pad$9 \$5 iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=3.1302p
++ PS=7.84u PD=14.26u
+M$21 iovdd \$5 pad iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.1302p AD=3.9294p
++ PS=14.26u PD=7.84u
+M$22 pad \$5 iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$23 iovdd \$5 pad$1 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$24 pad$1 \$5 iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$25 iovdd \$5 pad$2 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$26 pad$2 \$5 iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$27 iovdd \$5 pad$3 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$28 pad$3 \$5 iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$29 iovdd \$5 pad$4 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$30 pad$4 \$5 iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$31 iovdd \$5 pad$5 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$32 pad$5 \$5 iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$33 iovdd \$5 pad$6 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$34 pad$6 \$5 iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$35 iovdd \$5 pad$7 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$36 pad$7 \$5 iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$37 iovdd \$5 pad$8 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$38 pad$8 \$5 iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$39 iovdd \$5 pad$9 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$40 pad$9 \$5 iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=3.1302p
++ PS=7.84u PD=14.26u
+R$41 iovdd \$5 rppd w=0.5u l=12.9u ps=0 b=0 m=1
+.ENDS sg13g2_Clamp_P20N0D
+
+.SUBCKT sg13g2_Clamp_N20N0D \$1 \$2 iovss pad pad$1 pad$2 pad$3 pad$4 pad$5
++ pad$6 pad$7 pad$8 pad$9
+M$1 iovss \$4 pad \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.068p AD=2.596p PS=9.74u
++ PD=5.58u
+M$2 pad \$4 iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p PS=5.58u
++ PD=5.04u
+M$3 iovss \$4 pad$1 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p PS=5.04u
++ PD=5.58u
+M$4 pad$1 \$4 iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p PS=5.58u
++ PD=5.04u
+M$5 iovss \$4 pad$2 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p PS=5.04u
++ PD=5.58u
+M$6 pad$2 \$4 iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p PS=5.58u
++ PD=5.04u
+M$7 iovss \$4 pad$3 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p PS=5.04u
++ PD=5.58u
+M$8 pad$3 \$4 iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p PS=5.58u
++ PD=5.04u
+M$9 iovss \$4 pad$4 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p PS=5.04u
++ PD=5.58u
+M$10 pad$4 \$4 iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$11 iovss \$4 pad$5 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$12 pad$5 \$4 iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$13 iovss \$4 pad$6 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$14 pad$6 \$4 iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$15 iovss \$4 pad$7 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$16 pad$7 \$4 iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$17 iovss \$4 pad$8 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$18 pad$8 \$4 iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$19 iovss \$4 pad$9 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$20 pad$9 \$4 iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=2.068p
++ PS=5.58u PD=9.74u
+R$21 iovss \$4 rppd w=0.5u l=3.54u ps=0 b=0 m=1
+R$22 \$2 iovss ptap1 A=55.7736p P=328.08u
+.ENDS sg13g2_Clamp_N20N0D
+
+.SUBCKT sg13g2_Clamp_P8N8D \$1 iovss iovdd pad pad$1 pad$2 pad$3 gate
+M$1 iovdd gate pad iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.1302p AD=3.9294p
++ PS=14.26u PD=7.84u
+M$2 pad gate iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$3 iovdd gate pad$1 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$4 pad$1 gate iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$5 iovdd gate pad$2 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$6 pad$2 gate iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$7 iovdd gate pad$3 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$8 pad$3 gate iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=3.1302p
++ PS=7.84u PD=14.26u
+M$9 iovdd gate pad iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.1302p AD=3.9294p
++ PS=14.26u PD=7.84u
+M$10 pad gate iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$11 iovdd gate pad$1 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$12 pad$1 gate iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$13 iovdd gate pad$2 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$14 pad$2 gate iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$15 iovdd gate pad$3 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$16 pad$3 gate iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=3.1302p
++ PS=7.84u PD=14.26u
+D$17 gate iovdd dpantenna A=0.2304p P=1.92u m=1
+.ENDS sg13g2_Clamp_P8N8D
+
+.SUBCKT sg13g2_Clamp_N8N8D \$1 \$2 iovss pad pad$1 pad$2 pad$3 gate
+M$1 iovss gate pad \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.068p AD=2.596p PS=9.74u
++ PD=5.58u
+M$2 pad gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p PS=5.58u
++ PD=5.04u
+M$3 iovss gate pad$1 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$4 pad$1 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$5 iovss gate pad$2 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$6 pad$2 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$7 iovss gate pad$3 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$8 pad$3 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=2.068p
++ PS=5.58u PD=9.74u
+D$9 \$2 gate dantenna A=0.6084p P=3.12u m=1
+R$10 \$2 iovss ptap1 A=55.7736p P=328.08u
+.ENDS sg13g2_Clamp_N8N8D
+
+.SUBCKT sg13g2_GateLevelUpInv iovdd vdd vss pgate ngate core \$7
+X$1 iovdd ngate \$7 core vss vdd sg13g2_LevelUpInv
+X$2 iovdd pgate \$7 core vss vdd sg13g2_LevelUpInv
+.ENDS sg13g2_GateLevelUpInv
+
+.SUBCKT sg13g2_Clamp_N15N15D \$1 \$2 iovss pad pad$1 pad$2 pad$3 pad$4 pad$5
++ pad$6 pad$7 gate
+M$1 iovss gate pad \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.068p AD=2.596p PS=9.74u
++ PD=5.58u
+M$2 pad gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p PS=5.58u
++ PD=5.04u
+M$3 iovss gate pad$1 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$4 pad$1 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$5 iovss gate pad$2 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$6 pad$2 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$7 iovss gate pad$3 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$8 pad$3 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$9 iovss gate pad$4 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$10 pad$4 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$11 iovss gate pad$5 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$12 pad$5 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$13 iovss gate pad$6 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$14 pad$6 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$15 iovss gate pad$7 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=3.256p
++ PS=5.04u PD=10.28u
+D$16 \$2 gate dantenna A=0.6084p P=3.12u m=1
+R$17 \$2 iovss ptap1 A=55.7736p P=328.08u
+.ENDS sg13g2_Clamp_N15N15D
+
+.SUBCKT sg13g2_Clamp_P15N15D \$1 iovss iovdd pad pad$1 pad$2 pad$3 pad$4 pad$5
++ pad$6 pad$7 gate
+M$1 iovdd gate pad iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.1302p AD=3.9294p
++ PS=14.26u PD=7.84u
+M$2 pad gate iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$3 iovdd gate pad$1 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$4 pad$1 gate iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$5 iovdd gate pad$2 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$6 pad$2 gate iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$7 iovdd gate pad$3 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$8 pad$3 gate iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$9 iovdd gate pad$4 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$10 pad$4 gate iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$11 iovdd gate pad$5 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$12 pad$5 gate iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$13 iovdd gate pad$6 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$14 pad$6 gate iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$15 iovdd gate pad$7 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=4.9284p
++ PS=7.3u PD=14.8u
+M$16 iovdd gate pad iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.1302p AD=3.9294p
++ PS=14.26u PD=7.84u
+M$17 pad gate iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$18 iovdd gate pad$1 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$19 pad$1 gate iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$20 iovdd gate pad$2 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$21 pad$2 gate iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$22 iovdd gate pad$3 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$23 pad$3 gate iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$24 iovdd gate pad$4 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$25 pad$4 gate iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$26 iovdd gate pad$5 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$27 pad$5 gate iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$28 iovdd gate pad$6 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=3.9294p
++ PS=7.3u PD=7.84u
+M$29 pad$6 gate iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=2.1312p
++ PS=7.84u PD=7.3u
+M$30 iovdd gate pad$7 iovdd sg13_hv_pmos L=0.6u W=6.66u AS=2.1312p AD=4.9284p
++ PS=7.3u PD=14.8u
+D$31 gate iovdd dpantenna A=0.6084p P=3.12u m=1
+.ENDS sg13g2_Clamp_P15N15D
+
+.SUBCKT sg13g2_Clamp_P2N2D \$1 iovss iovdd pad gate
+M$1 iovdd gate pad iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.1302p AD=3.9294p
++ PS=14.26u PD=7.84u
+M$2 pad gate iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=3.1302p
++ PS=7.84u PD=14.26u
+M$3 iovdd gate pad iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.1302p AD=3.9294p
++ PS=14.26u PD=7.84u
+M$4 pad gate iovdd iovdd sg13_hv_pmos L=0.6u W=6.66u AS=3.9294p AD=3.1302p
++ PS=7.84u PD=14.26u
+D$5 gate iovdd dpantenna A=0.2304p P=1.92u m=1
+.ENDS sg13g2_Clamp_P2N2D
+
+.SUBCKT sg13g2_Clamp_N2N2D \$1 \$2 iovss gate pad
+M$1 iovss gate pad \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.068p AD=2.596p PS=9.74u
++ PD=5.58u
+M$2 pad gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=2.068p PS=5.58u
++ PD=9.74u
+D$3 \$2 gate dantenna A=0.6084p P=3.12u m=1
+R$4 \$2 iovss ptap1 A=55.7736p P=328.08u
+.ENDS sg13g2_Clamp_N2N2D
+
+.SUBCKT sg13g2_GateDecode iovdd vdd vss ngate pgate core en \$11
+X$1 iovdd ngate \$11 \$7 vss vdd sg13g2_LevelUp
+X$2 iovdd pgate \$11 \$6 vss vdd sg13g2_LevelUp
+X$3 \$8 core \$7 vdd vss \$11 sg13g2_io_nor2_x1
+X$4 vss vdd \$11 sg13g2_io_tie
+X$5 en \$8 vdd vss \$11 sg13g2_io_inv_x1
+X$6 en \$6 core vdd vss \$11 sg13g2_io_nand2_x1
+R$1 \$11 vss ptap1 A=1.1805p P=8.47u
+R$2 \$11 vss ptap1 A=1.182p P=8.48u
+.ENDS sg13g2_GateDecode
+
+.SUBCKT sg13g2_LevelDown \$1 pad iovdd iovss vss core vdd
+X$1 \$1 iovss pad iovdd sg13g2_SecondaryProtection
+M$1 core \$7 vss \$1 sg13_lv_nmos L=0.13u W=2.75u AS=0.935p AD=0.935p PS=6.18u
++ PD=6.18u
+M$2 vss pad \$7 \$1 sg13_hv_nmos L=0.45u W=2.65u AS=0.901p AD=0.901p PS=5.98u
++ PD=5.98u
+M$3 core \$7 vdd vdd sg13_lv_pmos L=0.13u W=4.75u AS=1.615p AD=1.615p PS=10.18u
++ PD=10.18u
+M$4 vdd pad \$7 vdd sg13_hv_pmos L=0.45u W=4.65u AS=1.581p AD=1.581p PS=9.98u
++ PD=9.98u
+.ENDS sg13g2_LevelDown
+
+.SUBCKT sg13g2_DCPDiode \$1 guard cathode anode anode$1
+D$1 anode$1 cathode dpantenna A=35.0028p P=58.08u m=1
+D$2 anode cathode dpantenna A=35.0028p P=58.08u m=1
+.ENDS sg13g2_DCPDiode
+
+.SUBCKT sg13g2_DCNDiode guard \$2 anode cathode cathode$1
+D$1 \$2 cathode$1 dantenna A=35.0028p P=58.08u m=1
+D$2 \$2 cathode dantenna A=35.0028p P=58.08u m=1
+R$3 \$2 anode ptap1 A=141.2964p P=221.76u
+.ENDS sg13g2_DCNDiode
+
+.SUBCKT sg13g2_RCClampInverter \$1 iovss in out supply
+M$1 iovss in iovss \$1 sg13_hv_nmos L=9.5u W=9u AS=3.06p AD=1.71p PS=18.68u
++ PD=9.38u
+M$2 iovss in iovss \$1 sg13_hv_nmos L=9.5u W=9u AS=1.71p AD=1.71p PS=9.38u
++ PD=9.38u
+M$3 iovss in iovss \$1 sg13_hv_nmos L=9.5u W=9u AS=1.71p AD=1.71p PS=9.38u
++ PD=9.38u
+M$4 iovss in iovss \$1 sg13_hv_nmos L=9.5u W=9u AS=1.71p AD=1.71p PS=9.38u
++ PD=9.38u
+M$5 iovss in iovss \$1 sg13_hv_nmos L=9.5u W=9u AS=1.71p AD=1.71p PS=9.38u
++ PD=9.38u
+M$6 iovss in iovss \$1 sg13_hv_nmos L=9.5u W=9u AS=1.71p AD=1.71p PS=9.38u
++ PD=9.38u
+M$7 iovss in iovss \$1 sg13_hv_nmos L=9.5u W=9u AS=1.71p AD=1.71p PS=9.38u
++ PD=9.38u
+M$8 iovss in out \$1 sg13_hv_nmos L=0.5u W=9u AS=1.71p AD=1.71p PS=9.38u
++ PD=9.38u
+M$9 out in iovss \$1 sg13_hv_nmos L=0.5u W=9u AS=1.71p AD=1.71p PS=9.38u
++ PD=9.38u
+M$10 iovss in out \$1 sg13_hv_nmos L=0.5u W=9u AS=1.71p AD=1.71p PS=9.38u
++ PD=9.38u
+M$11 out in iovss \$1 sg13_hv_nmos L=0.5u W=9u AS=1.71p AD=1.71p PS=9.38u
++ PD=9.38u
+M$12 iovss in out \$1 sg13_hv_nmos L=0.5u W=9u AS=1.71p AD=1.71p PS=9.38u
++ PD=9.38u
+M$13 out in iovss \$1 sg13_hv_nmos L=0.5u W=9u AS=1.71p AD=3.06p PS=9.38u
++ PD=18.68u
+M$14 iovss in iovss \$1 sg13_hv_nmos L=9.5u W=9u AS=3.06p AD=1.71p PS=18.68u
++ PD=9.38u
+M$15 iovss in iovss \$1 sg13_hv_nmos L=9.5u W=9u AS=1.71p AD=1.71p PS=9.38u
++ PD=9.38u
+M$16 iovss in iovss \$1 sg13_hv_nmos L=9.5u W=9u AS=1.71p AD=1.71p PS=9.38u
++ PD=9.38u
+M$17 iovss in iovss \$1 sg13_hv_nmos L=9.5u W=9u AS=1.71p AD=1.71p PS=9.38u
++ PD=9.38u
+M$18 iovss in iovss \$1 sg13_hv_nmos L=9.5u W=9u AS=1.71p AD=1.71p PS=9.38u
++ PD=9.38u
+M$19 iovss in iovss \$1 sg13_hv_nmos L=9.5u W=9u AS=1.71p AD=1.71p PS=9.38u
++ PD=9.38u
+M$20 iovss in iovss \$1 sg13_hv_nmos L=9.5u W=9u AS=1.71p AD=1.71p PS=9.38u
++ PD=9.38u
+M$21 iovss in out \$1 sg13_hv_nmos L=0.5u W=9u AS=1.71p AD=1.71p PS=9.38u
++ PD=9.38u
+M$22 out in iovss \$1 sg13_hv_nmos L=0.5u W=9u AS=1.71p AD=1.71p PS=9.38u
++ PD=9.38u
+M$23 iovss in out \$1 sg13_hv_nmos L=0.5u W=9u AS=1.71p AD=1.71p PS=9.38u
++ PD=9.38u
+M$24 out in iovss \$1 sg13_hv_nmos L=0.5u W=9u AS=1.71p AD=1.71p PS=9.38u
++ PD=9.38u
+M$25 iovss in out \$1 sg13_hv_nmos L=0.5u W=9u AS=1.71p AD=1.71p PS=9.38u
++ PD=9.38u
+M$26 out in iovss \$1 sg13_hv_nmos L=0.5u W=9u AS=1.71p AD=3.06p PS=9.38u
++ PD=18.68u
+M$27 supply in out supply sg13_hv_pmos L=0.5u W=7u AS=2.38p AD=1.33p PS=14.68u
++ PD=7.38u
+M$28 out in supply supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$29 supply in out supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$30 out in supply supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$31 supply in out supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$32 out in supply supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$33 supply in out supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$34 out in supply supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$35 supply in out supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$36 out in supply supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$37 supply in out supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$38 out in supply supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$39 supply in out supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$40 out in supply supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$41 supply in out supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$42 out in supply supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$43 supply in out supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$44 out in supply supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$45 supply in out supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$46 out in supply supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$47 supply in out supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$48 out in supply supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$49 supply in out supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$50 out in supply supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$51 supply in out supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$52 out in supply supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$53 supply in out supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$54 out in supply supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$55 supply in out supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$56 out in supply supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$57 supply in out supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$58 out in supply supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$59 supply in out supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$60 out in supply supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$61 supply in out supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$62 out in supply supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$63 supply in out supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$64 out in supply supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$65 supply in out supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$66 out in supply supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$67 supply in out supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$68 out in supply supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$69 supply in out supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$70 out in supply supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$71 supply in out supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$72 out in supply supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$73 supply in out supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$74 out in supply supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$75 supply in out supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=1.33p PS=7.38u
++ PD=7.38u
+M$76 out in supply supply sg13_hv_pmos L=0.5u W=7u AS=1.33p AD=2.38p PS=7.38u
++ PD=14.68u
+.ENDS sg13g2_RCClampInverter
+
+.SUBCKT sg13g2_RCClampResistor \$1 pin1|pin2
+.ENDS sg13g2_RCClampResistor
+
+.SUBCKT sg13g2_Clamp_N43N43D4R \$1 \$2 iovss pad pad$1 pad$2 pad$3 pad$4 pad$5
++ pad$6 pad$7 pad$8 pad$9 pad$10 pad$11 pad$12 pad$13 pad$14 pad$15 pad$16
++ pad$17 pad$18 pad$19 pad$20 pad$21 gate
+M$1 iovss gate pad \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.068p AD=2.596p PS=9.74u
++ PD=5.58u
+M$2 pad gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p PS=5.58u
++ PD=5.04u
+M$3 iovss gate pad$1 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$4 pad$1 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$5 iovss gate pad$2 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$6 pad$2 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$7 iovss gate pad$3 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$8 pad$3 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$9 iovss gate pad$4 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$10 pad$4 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$11 iovss gate pad$5 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$12 pad$5 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$13 iovss gate pad$6 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$14 pad$6 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$15 iovss gate pad$7 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$16 pad$7 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$17 iovss gate pad$8 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$18 pad$8 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$19 iovss gate pad$9 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$20 pad$9 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$21 iovss gate pad$10 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$22 pad$10 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$23 iovss gate pad$11 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$24 pad$11 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$25 iovss gate pad$12 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$26 pad$12 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$27 iovss gate pad$13 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$28 pad$13 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$29 iovss gate pad$14 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$30 pad$14 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$31 iovss gate pad$15 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$32 pad$15 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$33 iovss gate pad$16 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$34 pad$16 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$35 iovss gate pad$17 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$36 pad$17 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$37 iovss gate pad$18 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$38 pad$18 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$39 iovss gate pad$19 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$40 pad$19 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$41 iovss gate pad$20 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$42 pad$20 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$43 iovss gate pad$21 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=3.256p
++ PS=5.04u PD=10.28u
+M$44 iovss gate pad \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.068p AD=2.596p PS=9.74u
++ PD=5.58u
+M$45 pad gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p PS=5.58u
++ PD=5.04u
+M$46 iovss gate pad$1 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$47 pad$1 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$48 iovss gate pad$2 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$49 pad$2 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$50 iovss gate pad$3 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$51 pad$3 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$52 iovss gate pad$4 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$53 pad$4 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$54 iovss gate pad$5 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$55 pad$5 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$56 iovss gate pad$6 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$57 pad$6 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$58 iovss gate pad$7 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$59 pad$7 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$60 iovss gate pad$8 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$61 pad$8 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$62 iovss gate pad$9 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$63 pad$9 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$64 iovss gate pad$10 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$65 pad$10 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$66 iovss gate pad$11 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$67 pad$11 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$68 iovss gate pad$12 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$69 pad$12 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$70 iovss gate pad$13 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$71 pad$13 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$72 iovss gate pad$14 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$73 pad$14 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$74 iovss gate pad$15 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$75 pad$15 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$76 iovss gate pad$16 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$77 pad$16 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$78 iovss gate pad$17 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$79 pad$17 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$80 iovss gate pad$18 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$81 pad$18 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$82 iovss gate pad$19 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$83 pad$19 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$84 iovss gate pad$20 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$85 pad$20 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$86 iovss gate pad$21 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=3.256p
++ PS=5.04u PD=10.28u
+M$87 iovss gate pad \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.068p AD=2.596p PS=9.74u
++ PD=5.58u
+M$88 pad gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p PS=5.58u
++ PD=5.04u
+M$89 iovss gate pad$1 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$90 pad$1 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$91 iovss gate pad$2 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$92 pad$2 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$93 iovss gate pad$3 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$94 pad$3 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$95 iovss gate pad$4 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$96 pad$4 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$97 iovss gate pad$5 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$98 pad$5 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$99 iovss gate pad$6 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$100 pad$6 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$101 iovss gate pad$7 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$102 pad$7 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$103 iovss gate pad$8 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$104 pad$8 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$105 iovss gate pad$9 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$106 pad$9 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$107 iovss gate pad$10 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$108 pad$10 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$109 iovss gate pad$11 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$110 pad$11 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$111 iovss gate pad$12 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$112 pad$12 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$113 iovss gate pad$13 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$114 pad$13 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$115 iovss gate pad$14 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$116 pad$14 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$117 iovss gate pad$15 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$118 pad$15 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$119 iovss gate pad$16 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$120 pad$16 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$121 iovss gate pad$17 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$122 pad$17 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$123 iovss gate pad$18 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$124 pad$18 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$125 iovss gate pad$19 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$126 pad$19 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$127 iovss gate pad$20 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$128 pad$20 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$129 iovss gate pad$21 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=3.256p
++ PS=5.04u PD=10.28u
+M$130 iovss gate pad \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.068p AD=2.596p
++ PS=9.74u PD=5.58u
+M$131 pad gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$132 iovss gate pad$1 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$133 pad$1 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$134 iovss gate pad$2 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$135 pad$2 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$136 iovss gate pad$3 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$137 pad$3 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$138 iovss gate pad$4 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$139 pad$4 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$140 iovss gate pad$5 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$141 pad$5 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$142 iovss gate pad$6 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$143 pad$6 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$144 iovss gate pad$7 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$145 pad$7 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$146 iovss gate pad$8 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$147 pad$8 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$148 iovss gate pad$9 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$149 pad$9 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$150 iovss gate pad$10 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$151 pad$10 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$152 iovss gate pad$11 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$153 pad$11 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$154 iovss gate pad$12 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$155 pad$12 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$156 iovss gate pad$13 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$157 pad$13 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$158 iovss gate pad$14 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$159 pad$14 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$160 iovss gate pad$15 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$161 pad$15 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$162 iovss gate pad$16 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$163 pad$16 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$164 iovss gate pad$17 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$165 pad$17 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$166 iovss gate pad$18 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$167 pad$18 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$168 iovss gate pad$19 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$169 pad$19 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$170 iovss gate pad$20 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=2.596p
++ PS=5.04u PD=5.58u
+M$171 pad$20 gate iovss \$2 sg13_hv_nmos L=0.6u W=4.4u AS=2.596p AD=1.408p
++ PS=5.58u PD=5.04u
+M$172 iovss gate pad$21 \$2 sg13_hv_nmos L=0.6u W=4.4u AS=1.408p AD=3.256p
++ PS=5.04u PD=10.28u
+D$173 \$2 gate dantenna A=0.2304p P=1.92u m=1
+R$174 \$2 iovss ptap1 A=65.6472p P=386.16u
+.ENDS sg13g2_Clamp_N43N43D4R
+
+.SUBCKT sg13g2_LevelUpInv iovdd o \$5 i vss vdd
+M$1 \$6 i vss \$5 sg13_lv_nmos L=0.13u W=2.75u AS=0.935p AD=0.935p PS=6.18u
++ PD=6.18u
+M$2 vss \$4 o \$5 sg13_hv_nmos L=0.45u W=1.9u AS=0.646p AD=0.646p PS=4.48u
++ PD=4.48u
+M$3 \$3 i vss \$5 sg13_hv_nmos L=0.45u W=1.9u AS=0.646p AD=0.361p PS=4.48u
++ PD=2.28u
+M$4 vss \$6 \$4 \$5 sg13_hv_nmos L=0.45u W=1.9u AS=0.361p AD=0.646p PS=2.28u
++ PD=4.48u
+M$5 \$6 i vdd vdd sg13_lv_pmos L=0.13u W=4.75u AS=1.615p AD=1.615p PS=10.18u
++ PD=10.18u
+M$6 iovdd \$4 o iovdd sg13_hv_pmos L=0.45u W=3.9u AS=1.326p AD=1.326p PS=8.48u
++ PD=8.48u
+M$7 \$3 \$4 iovdd iovdd sg13_hv_pmos L=0.45u W=0.3u AS=0.102p AD=0.057p
++ PS=1.28u PD=0.68u
+M$8 iovdd \$3 \$4 iovdd sg13_hv_pmos L=0.45u W=0.3u AS=0.057p AD=0.102p
++ PS=0.68u PD=1.28u
+.ENDS sg13g2_LevelUpInv
+
+.SUBCKT sg13g2_io_nand2_x1 i1 nq i0 vdd vss \$6
+M$1 vss i0 \$8 \$6 sg13_lv_nmos L=0.13u W=3.93u AS=1.3362p AD=0.7467p PS=8.54u
++ PD=4.31u
+M$2 \$8 i1 nq \$6 sg13_lv_nmos L=0.13u W=3.93u AS=0.7467p AD=1.4148p PS=4.31u
++ PD=8.58u
+M$3 vdd i0 nq vdd sg13_lv_pmos L=0.13u W=4.41u AS=1.4994p AD=0.8379p PS=9.5u
++ PD=4.79u
+M$4 nq i1 vdd vdd sg13_lv_pmos L=0.13u W=4.41u AS=0.8379p AD=1.5876p PS=4.79u
++ PD=9.54u
+.ENDS sg13g2_io_nand2_x1
+
+.SUBCKT sg13g2_io_tie vss vdd \$3
+.ENDS sg13g2_io_tie
+
+.SUBCKT sg13g2_io_nor2_x1 i1 i0 nq vdd vss \$6
+M$1 vss i0 nq \$6 sg13_lv_nmos L=0.13u W=3.93u AS=1.3362p AD=0.7467p PS=8.54u
++ PD=4.31u
+M$2 nq i1 vss \$6 sg13_lv_nmos L=0.13u W=3.93u AS=0.7467p AD=1.4148p PS=4.31u
++ PD=8.58u
+M$3 vdd i0 \$8 vdd sg13_lv_pmos L=0.13u W=4.41u AS=1.4994p AD=0.8379p PS=9.5u
++ PD=4.79u
+M$4 \$8 i1 nq vdd sg13_lv_pmos L=0.13u W=4.41u AS=0.8379p AD=1.5876p PS=4.79u
++ PD=9.54u
+.ENDS sg13g2_io_nor2_x1
+
+.SUBCKT sg13g2_LevelUp iovdd o \$5 i vss vdd
+M$1 \$6 i vss \$5 sg13_lv_nmos L=0.13u W=2.75u AS=0.935p AD=0.935p PS=6.18u
++ PD=6.18u
+M$2 vss \$4 o \$5 sg13_hv_nmos L=0.45u W=1.9u AS=0.646p AD=0.646p PS=4.48u
++ PD=4.48u
+M$3 \$3 \$6 vss \$5 sg13_hv_nmos L=0.45u W=1.9u AS=0.646p AD=0.361p PS=4.48u
++ PD=2.28u
+M$4 vss i \$4 \$5 sg13_hv_nmos L=0.45u W=1.9u AS=0.361p AD=0.646p PS=2.28u
++ PD=4.48u
+M$5 \$6 i vdd vdd sg13_lv_pmos L=0.13u W=4.75u AS=1.615p AD=1.615p PS=10.18u
++ PD=10.18u
+M$6 iovdd \$4 o iovdd sg13_hv_pmos L=0.45u W=3.9u AS=1.326p AD=1.326p PS=8.48u
++ PD=8.48u
+M$7 \$3 \$4 iovdd iovdd sg13_hv_pmos L=0.45u W=0.3u AS=0.102p AD=0.057p
++ PS=1.28u PD=0.68u
+M$8 iovdd \$3 \$4 iovdd sg13_hv_pmos L=0.45u W=0.3u AS=0.057p AD=0.102p
++ PS=0.68u PD=1.28u
+.ENDS sg13g2_LevelUp
+
+.SUBCKT sg13g2_io_inv_x1 i nq vdd vss \$5
+M$1 vss i nq \$5 sg13_lv_nmos L=0.13u W=3.93u AS=1.3362p AD=1.3362p PS=8.54u
++ PD=8.54u
+M$2 vdd i nq vdd sg13_lv_pmos L=0.13u W=4.41u AS=1.4994p AD=1.4994p PS=9.5u
++ PD=9.5u
+.ENDS sg13g2_io_inv_x1
+
+.SUBCKT sg13g2_SecondaryProtection \$1 iovss core|pad iovdd
+D$1 \$1 core|pad dantenna A=1.984p P=7.48u m=1
+D$2 core|pad iovdd dpantenna A=3.1872p P=11.24u m=1
+.ENDS sg13g2_SecondaryProtection

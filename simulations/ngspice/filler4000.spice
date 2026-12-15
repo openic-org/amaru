@@ -1,0 +1,7 @@
+** Spice netlist
+
+.SUBCKT sg13g2_Filler4000 iovdd iovss vdd vss
+*.PININFO iovdd:B iovss:B vdd:B vss:B
+XR1 vss sub! ptap1 r=63.078 A=5.856p Perim=9.68u w=2.42u l=2.42u
+XR0 iovss sub! ptap1 r=625.742m A=1.416n Perim=150.5u w=37.625u l=37.625u
+.ENDS
